@@ -1,5 +1,10 @@
 *In this file the process of the development will be documented.*
 
+**June 5, 2015**  
+Write DESIGN doc  
+Create and import designs  
+Fix constraint warning in SendBar  
+
 **June 4, 2015**  
 First work on Friend system  
 Send (and create) FriendRequests through UIAlertController  
