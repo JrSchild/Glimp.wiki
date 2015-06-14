@@ -1,11 +1,11 @@
 *In this file the process of the development will be documented.*
 
-**June 14, 2015**
+**June 14, 2015**  
 Method for selecting friends
 Implement select all/none button
 All elements of ThumbnailCell are userInteractionEnabled=NO because otherwise it will block tap events sometimes
 
-**June 13, 2015**
+**June 13, 2015**  
 Fix the profile view, profile images, edit profile image
 Show profile images in HomeView
 Show username, email + icons in profile view
@@ -13,7 +13,7 @@ Set profile photo on incoming Glimp requests
 Set a bottom overlay on friend requests so the whole thumbnail has an overlay
 Fix timeroverlay-top so it doesn't have a double opacity background on each other
 
-**June 12, 2015**
+**June 12, 2015**  
 Extract CollectionCells into separate xib files, move them to Cells folder
 Work on GlimpView
 Load sent Glimps into GlimpsController
@@ -27,14 +27,14 @@ Initialize ProfileViewController
 Create the unwind segue for ProfileViewController (by modifying XML)
 Fix SwipeLeftSegue(+Unwind) and move to Segue folder
 
-**June 11, 2015**
+**June 11, 2015**  
 Import BABCropperView and bridge between them
 Create a new CropperView + ImagePickerViewController
 Answer with your own glimp, get it working
 Add answerGlimpRequestIn to GlimpsCollection
 Show indicator on cell when answering glimp
 
-**June 10, 2015**
+**June 10, 2015**  
 TimerOverlay in cell is now a UIView, load glimps on app load
 Reset selected friends after sending glimp request
 Set request object on cell if there is one
@@ -45,7 +45,7 @@ Render incoming requests in section 1
 Create empty cell with message if there are no requests
 Remove home data, it was dummy stuff after all
 
-**June 9, 2015**
+**June 9, 2015**  
 Import a simple EventManager
 Create GlimpsCollection with sendRequest method
 Init GlimpsCollection in LoginViewController
@@ -56,13 +56,13 @@ Remove requests after they expire
 Load Glimps after log in
 Rename EventManager to EventEmiter
 
-**June 8, 2015**
+**June 8, 2015**  
 Collections: Manually reset the collections rather than destroying before reloading
 Implement UIRefreshControl: Reload data on pull to refresh
 selected users is a dictionary with user_id as key
 Bugfix where refreshing loses selected users
 
-**June 7, 2015**
+**June 7, 2015**  
 Create Collection classes to abstract data handling out.
 Import clock.png in Images and set on the ThumbnailCollectionViewCell.
 Fix outgoing requests, check and filter everything. Delete outgoing friend requests, show outgoing friend requests in collection
