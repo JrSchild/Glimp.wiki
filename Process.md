@@ -4,6 +4,7 @@
 Method for selecting friends  
 Implement select all/none button  
 All elements of ThumbnailCell are userInteractionEnabled=NO because otherwise it will block tap events sometimes  
+When resetting ThumbnailCollectionViewCell also reset state of selected.  
 
 **June 13, 2015**  
 Fix the profile view, profile images, edit profile image  
