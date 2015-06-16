@@ -11,6 +11,10 @@ Implement SharedGlimpViewController
 Subclass UICollectionView to ThumbnailCollectionView: add specific properties like 4 column layout  
 Use new ThumbnailCollectionView class in ViewControllers, removes duplicate code  
 Create RefreshData method to reload all data in parallel, DRYs out code  
+Remove old EventEmitter  
+Implement NSNotificationCenter in Collections  
+Add Constants file  
+Observer events from Collections in ViewControllers to automatically refresh data  
 
 **June 15, 2015**  
 Change bundle identifier and deployment target to iOS 7.1  
