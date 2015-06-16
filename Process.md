@@ -1,10 +1,30 @@
 *In this file the process of the development will be documented.*
 
+**June 16, 2015**  
+Add shadow color to countdown timers for improved visibility.  
+Import app icons for iPhone  
+Only use portrait mode  
+First work on shared Glimps view: create view controllers, storyboard, exit segues  
+Add Long press observer on cells  
+Add findSharedGlimps method to GlimpsCollection  
+Implement SharedGlimpViewController  
+Subclass UICollectionView to ThumbnailCollectionView: add specific properties like 4 column layout  
+Use new ThumbnailCollectionView class in ViewControllers, removes duplicate code  
+Create RefreshData method to reload all data in parallel, DRYs out code  
+
+**June 15, 2015**  
+Change bundle identifier and deployment target to iOS 7.1  
+Move ImagePicker buttons further down to the bottom    
+First setup of push notifications in app  
+Instantiate collectionView from Glimp+HomeControllers to fix cell-margin bug on device  
+UIAlertController is iOS-8 only, use a UIAlertView  
+Subtly adjust size of profile information  
+
 **June 14, 2015**  
 Method for selecting friends  
 Implement select all/none button  
 All elements of ThumbnailCell are userInteractionEnabled=NO because otherwise it will block tap events sometimes  
-When resetting ThumbnailCollectionViewCell also reset state of selected.  
+When resetting ThumbnailCollectionViewCell also reset state of selected  
 
 **June 13, 2015**  
 Fix the profile view, profile images, edit profile image  
