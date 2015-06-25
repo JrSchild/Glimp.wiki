@@ -5,6 +5,8 @@ Reorganize files, Controllers to Controllers dir, Views to Views dir
 Work on REPORT and README  
 Add custom logo to Login- and RegisterView  
 When answering a Glimp automatically remove it from incoming glimp requests  
+Add comments, refactor code, remove println's  
+Move magic numbers to Constants  
 
 **June 24, 2015**  
 Move VPCropper files to specific folder  
