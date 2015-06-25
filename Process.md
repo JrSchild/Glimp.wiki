@@ -1,7 +1,43 @@
 *In this file the process of the development will be documented.*
 
+**June 25, 2015**  
+Reorganize files, Controllers to Controllers dir, Views to Views dir  
+Work on REPORT and README  
+Add custom logo to Login- and RegisterView  
+When answering a Glimp automatically remove it from incoming glimp requests  
+
+**June 24, 2015**  
+Move VPCropper files to specific folder  
+Remove NSLogs  
+Automatically sort Friends when data is refreshed or friends have been loaded  
+Provide feedback when user is not found  
+
+**June 23, 2015**  
+When toggling all friends, set sendBar before reloading data  
+Fix countdown overlay  
+Remove unused properties  
+Sort friends on outgoing glimp requests and shared Glimps  
+Create timerbutton, set the timer for expires_at of glimp request  
+Use camera for answering Glimps  
+Properly remove received Glimp request when expired  
+
+**June 22, 2015**  
+Change Profile picture: Either take photo or choose from camera roll  
+GlimpView: Use Glimps received, rather than sent Glimps  
+Import new Cropper and implement this in HomeViewController  
+Always hide statusbar in VPViewController  
+Remove old BABCropperView and implement new cropper in ProfileView  
+When toggling all/none friends, exclude friends that are already requested  
+
+**June 19, 2015**  
+Use custom signup delegate on logInController to hide signup view after register  
+
+**June 17, 2015**  
+Automatically refresh data when a push notification comes in  
+Add logOut button, implement logOut functionality on App Delegate  
+
 **June 16, 2015**  
-Add shadow color to countdown timers for improved visibility.  
+Add shadow color to countdown timers for improved visibility  
 Import app icons for iPhone  
 Only use portrait mode  
 First work on shared Glimps view: create view controllers, storyboard, exit segues  
